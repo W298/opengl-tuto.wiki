@@ -12,6 +12,6 @@
 
 <img src="https://user-images.githubusercontent.com/25034289/215676808-bae03ccf-ffb2-4984-a154-7eeef16372ce.png" width="30%" />
 
-- FOV: 45deg
-- FOV: 90deg
-- FOV: 45deg, translate to vec3(2, 1, 0), scale to vec3(0.5f, 0.5f, 0.5f)
+- `FOV: 45deg`
+- `FOV: 90deg`
+- `FOV: 45deg, translate to vec3(2, 1, 0), scale to vec3(0.5f, 0.5f, 0.5f)`
