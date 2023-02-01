@@ -1,10 +1,18 @@
+### A Colored Cube
+
+<img src="https://user-images.githubusercontent.com/25034289/215955261-ae13436e-5b18-4350-874d-31a9705a15d5.png" width="30%" />
+<img src="https://user-images.githubusercontent.com/25034289/215955312-a0579d96-8307-4c67-aa4b-13558da43777.png" width="30%" />
+<img src="https://user-images.githubusercontent.com/25034289/215955378-835658dd-de50-4039-8b2e-a2d77da2ec06.gif" width="30%" />
+
+- Random color (Each launch)
+- Color depending on vertex position (-1.0f ~ 1.0f => 0 ~ 1.0f)
+- Random color (Each frame)
+
 ### Matrices
 [Source](https://github.com/W298/opengl-tuto/tree/5aac1e09be028362f833bd441b62065dfb4cb530/playground)
 
 <img src="https://user-images.githubusercontent.com/25034289/215676535-8ab7a903-b229-4459-b5ae-e81d35324eb1.png" width="30%" />
-
 <img src="https://user-images.githubusercontent.com/25034289/215676763-2c7f9625-8c0c-4412-8115-0058efd5e620.png" width="30%" />
-
 <img src="https://user-images.githubusercontent.com/25034289/215676808-bae03ccf-ffb2-4984-a154-7eeef16372ce.png" width="30%" />
 
 - `FOV: 45deg`
