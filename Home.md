@@ -1,3 +1,8 @@
+### A Textured Cube
+[Source](https://github.com/W298/opengl-tuto/tree/64af874b26d26e6a772a773d80948ec398070fcc/playground)
+
+<img src="https://user-images.githubusercontent.com/25034289/215966049-0914920d-0914-462e-983c-f64654fbb4f6.png" width="30%" />
+
 ### A Colored Cube
 [Source](https://github.com/W298/opengl-tuto/tree/b55cd1cc3f171c6814d23df8887167cc857d550c/playground)
 
