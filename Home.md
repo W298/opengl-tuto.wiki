@@ -1,3 +1,6 @@
+### Keyboard & Mouse input
+<img src="https://user-images.githubusercontent.com/25034289/216243881-342b5298-3e72-4709-b09b-73248dee3638.gif" width="30%" />
+
 ### A Textured Cube
 [Source](https://github.com/W298/opengl-tuto/tree/64af874b26d26e6a772a773d80948ec398070fcc/playground)
 
