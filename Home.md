@@ -1,7 +1,9 @@
 ### Keyboard & Mouse input
-[Source](https://github.com/W298/opengl-tuto/tree/2c76de5a1e52e6572cb7b805b33724e00a8798ee/playground)
+[Source - 1](https://github.com/W298/opengl-tuto/tree/2c76de5a1e52e6572cb7b805b33724e00a8798ee/playground)
+[Source - 2](https://github.com/W298/opengl-tuto/tree/2f9381703f7d5908a9a7308c1c585ea263088f86/playground)
 
 <img src="https://user-images.githubusercontent.com/25034289/216243881-342b5298-3e72-4709-b09b-73248dee3638.gif" width="30%" />
+<img src="https://user-images.githubusercontent.com/25034289/216266028-7a2471db-86b9-45b8-bc1f-02fd3c7e3b68.gif" width="30%" />
 
 ### A Textured Cube
 [Source](https://github.com/W298/opengl-tuto/tree/64af874b26d26e6a772a773d80948ec398070fcc/playground)
