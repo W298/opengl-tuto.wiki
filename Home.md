@@ -1,3 +1,8 @@
+### Model Loading
+[Source](https://github.com/W298/opengl-tuto/tree/c02450f8f1a9856dcfca1a0a3397bce375a8a112/playground)
+
+<img src="https://user-images.githubusercontent.com/25034289/216531720-f063f034-7eff-48c7-b521-122c27fae5be.gif" width="30%" />
+
 ### Keyboard & Mouse input
 - [Source - 1](https://github.com/W298/opengl-tuto/tree/2c76de5a1e52e6572cb7b805b33724e00a8798ee/playground)
 - [Source - 2](https://github.com/W298/opengl-tuto/tree/2f9381703f7d5908a9a7308c1c585ea263088f86/playground)
