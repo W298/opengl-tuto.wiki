@@ -1,3 +1,8 @@
+### Basic Shading
+[Source](https://github.com/W298/opengl-tuto/tree/73bce8168649301e9e5f98d92dcb16f7b43a24b0/playground)
+
+<img src="https://user-images.githubusercontent.com/25034289/216755171-7c4470e2-bcc7-4e59-8c93-f45b270c3297.png" width="30%" />
+
 ### Model Loading
 [Source](https://github.com/W298/opengl-tuto/tree/c02450f8f1a9856dcfca1a0a3397bce375a8a112/playground)
 
