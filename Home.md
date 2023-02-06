@@ -1,3 +1,8 @@
+### Transparency
+[Source](https://github.com/W298/opengl-tuto/tree/b4860dbeaf1f6dbdfff4ba30c6b650f7e2954e96)
+
+<img src="https://user-images.githubusercontent.com/25034289/216885493-6c9f5a7d-7b72-4fdb-bc1b-14e69319fc40.png" width="30%" />
+
 ### Basic Shading
 [Source](https://github.com/W298/opengl-tuto/tree/73bce8168649301e9e5f98d92dcb16f7b43a24b0/playground)
 
