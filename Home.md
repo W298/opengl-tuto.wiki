@@ -1,3 +1,8 @@
+### 2D Text
+[Source](https://github.com/W298/opengl-tuto/tree/71a22f1c01e70ce5e87fe514034ca451b7ce368e/playground)
+
+<img src="https://user-images.githubusercontent.com/25034289/217862934-8d74818f-0af2-42fa-993a-ae55c02d3f95.gif" width="30%" />
+
 ### Transparency
 [Source](https://github.com/W298/opengl-tuto/tree/b4860dbeaf1f6dbdfff4ba30c6b650f7e2954e96)
 
